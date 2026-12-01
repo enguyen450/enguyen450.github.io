@@ -14,7 +14,7 @@ div.home-container {
 div.container { 
 	position: relative;
 	min-height: 100vh;
-	max-width: 50em;
+	max-width: 70em;
 	margin: auto;
 	background-color: white;
 }
@@ -296,7 +296,7 @@ a:hover {
 
 	ul.pages {
 		display: grid;
-		grid-template-columns: repeat(4, 1fr);
+		grid-template-columns: repeat(4, 4em);
 		margin: 4em 4em;
 	}
 
@@ -320,4 +320,3 @@ a:hover {
 	}
 
 }
-
