@@ -1,0 +1,345 @@
+/*CSS DOCUMENT*/
+
+html, body, div, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {margin: 0; padding: 0; border: 0; font-size: 100%; font: inherit;} /*My edited version of the Eric Meyer’s reset tool. You may want to include this in all of your future CSS files. */
+
+
+div.home-container { 
+	background: url(homeimagebee4.png) center center fixed;
+	background-size: cover;
+	position: relative;
+	min-height: 100vh;
+	background-color: rgb(244 180 45);
+}
+
+div.container { 
+	position: relative;
+	min-height: 100vh;
+	max-width: 70em;
+	margin: auto;
+	background-color: white;
+}
+
+div.flex-container {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+}
+
+/* >>> IMPORTANT: you have to change the wrap of the content of your home page (index) in a div with a class home-container to make it work. If you used a div with the class container on your home, you’ll only need to change the name of the class. And you need a div with the class container and all the other pages.  */
+
+main { 
+	padding:0;
+	margin: 1em;
+	font-family: sans-serif;
+	}
+
+img {
+    width: 100%; /*Please leave this line.*/
+     display: block;
+}
+
+header {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	background: rgb(242 150 57);
+	padding: 1rem 1rem;
+	}
+
+h1 {
+	width: 300px;
+	margin: 1em;
+	}
+
+h2.menu {
+	font-size: 50px;
+	margin: 1rem;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	font-weight: bold;
+	margin-bottom: 0;
+}
+
+h4 {
+	font-weight: bold;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h2 {
+	font-size: 25px;
+	margin: 0;
+	}
+	
+h3 {
+	font-size: 25px;
+	margin: 1rem;
+	margin-left: 0;
+	font-weight: bold;
+}
+
+h4 {
+	margin: 1rem;
+	margin-left: 0;
+}
+
+a {
+	text-decoration: none;
+	}
+
+nav ul  {
+	display: grid;
+	grid-template-columns: none;
+	text-align: right;
+	}
+	
+ul li 	{
+	list-style-type: none;
+}
+
+figure {
+	margin-bottom: 1em;
+}
+
+figure.about-image {
+	margin: 1em;
+}
+
+figure.contact-image {
+	width: 100%;
+	display: block;
+}
+
+main.menu ul {
+		margin: 1em 1em;
+}	
+
+
+body {
+	font-family: sans-serif;
+}
+
+p {
+	margin: 1em 1em;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	}
+	
+p.description {
+	grid-column: ____;
+	margin: ____;
+	}
+	
+p.price {
+	color: rgb(242 110 57);
+	margin: 1rem;
+	text-align: right;
+	}
+	
+nav ul li {
+	text-transform: uppercase;
+	font-weight: bold;
+	margin-bottom: 2em;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	}
+	
+nav ul li a {
+	color: rgb(56 19 7);
+	background-color: rgb(244 180 45);
+	border-radius: 8px;
+	padding: 10px;
+	}
+
+li a {
+	color: rgb(240 170 57);
+}
+	
+
+h2.slogan {
+	font-size: 65px;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	margin: 0;
+	padding: 1rem;
+	text-align: center;
+	color: white;	
+	}
+
+p.location {
+	font-size: 20px;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	color: rgb(242 110 57);
+	margin: 1rem 1rem 1rem;
+	text-align: center;
+	
+}
+p.number {
+	font-size: 20px;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+	color: rgb(242 110 57);
+	margin: 1rem 1rem 1rem;
+	text-align: center;
+	
+}
+
+ol.hours li {
+	list-style-type: none;
+	color: rgb(242 110 57);
+}
+	
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+  height: 3rem; 
+  box-sizing: border-box;
+}
+
+address {
+	color: rgb(242 110 57);
+	}
+
+footer p {
+	margin: 0;
+	padding: 1em;
+	background-color: rgb(244 180 45);
+	font-family: sans-serif;
+}
+
+nav ul li.selected a {
+	background-color: rgb(244 180 45);
+	color: white;
+}
+
+a:focus {
+	outline: rgb(242 110 57) solid 1px;
+}
+
+a:hover {
+	outline: rgb(242 110 57) solid 1px;
+}
+
+.cardphoto img {
+    display: block;
+    max-width: 100%; /* makes image responsive if needed but makes sure it doesn't stretch */
+  }
+ 
+  /* make the Section class cards here.  */
+ 
+  .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+  }
+ 
+  /* make the card flex. The default is row so change flex direction to vertical. */
+  .card {
+    background-color: rgb(245 230 190);
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    min-width: 250px;
+    max-width: 350px;
+    border-radius: 0.5rem;
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    box-shadow: 0 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+    top: 0;
+  }
+  .card:hover {
+    transition: all 0.1s ease-in;
+    top: -2px;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.2);
+  }
+ 
+  .cardphoto {
+    max-height: 250px;
+    overflow: hidden;
+  }
+ 
+  .cardarticle {
+    padding: 2.5rem;
+    flex-grow: 1;
+  }
+ 
+  /* typography */
+  .cardh3 {
+    font-size: 2rem;
+    margin: 0;
+    color: rgb(242 110 57);
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+ 
+  .card p {
+    font-size: 1rem;
+    line-height: 1.5;
+	
+  }
+ 
+  .card footer {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+    text-align: center;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  }
+
+  .cardh3 h3{
+      color:#444;
+  }
+ 
+  .card p {
+      color: rgb(200 110 60);
+  }
+
+  .border:hover
+{
+ box-shadow: inset 0 0 0 25px #53a7ea;
+}
+
+.color:hover
+{
+ background:#53a7ea;
+}
+
+a.cardbutton {
+	color: rgb(240 170 57)
+}
+
+.grow:hover
+{
+ -webkit-transform: scale(1.3);
+ -ms-transform: scale(1.3);
+ transform: scale(1.3);
+}
+
+	main.paragraphs {
+		text-indent: 2em;
+	}
+
+@media screen and (min-width: 50em) {
+
+	ul.pages {
+		display: grid;
+		grid-template-columns: repeat(4, 4em);
+		margin: 4em 4em;
+	}
+
+	ul {
+		display: grid;
+		grid-template-columns: repeat(2, 1fr);
+		column-gap: 20px;
+	}
+
+	
+
+	body {
+		background-color: rgb(244 180 45);
+		background: url(back4.webp)
+	}
+
+	main.paragraphs {
+		max-width: 30em;
+		margin-left: auto;
+		margin-right: auto;
+	}
+
+}
