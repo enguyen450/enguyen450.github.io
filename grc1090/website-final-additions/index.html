@@ -11,6 +11,25 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
+<style>
+        div.home-container {
+          animation: fadeInAnimation ease 2s;
+          animation-iteration-count: 1;
+          animation-fill-mode: forwards;
+        }
+
+        @keyframes fadeInAnimation {
+          0% {
+            opacity: 0;
+          }
+
+          100% {
+            opacity: 1;
+          }
+        }
+      </style>
+
+
 <body>
   <div class="container">
     <header>
@@ -31,24 +50,7 @@
 
     <div class="home-container">
 
-      <style>
-        div.home-container {
-          animation: fadeInAnimation ease 2s;
-          animation-iteration-count: 1;
-          animation-fill-mode: forwards;
-        }
-
-        @keyframes fadeInAnimation {
-          0% {
-            opacity: 0;
-          }
-
-          100% {
-            opacity: 1;
-          }
-        }
-      </style>
-
+      
       <h2 class="slogan">Nothing's as Sweet as Honey!</h2>
 
       <p class="location">123 Happy Ave, San Luis Obispo, California</p>
